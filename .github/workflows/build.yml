@@ -1,0 +1,30 @@
+
+name: Build Jude Visulas
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+      - name: Build client
+        run: gradle -p JudeClient build
+      - name: Build server
+        run: gradle -p JudeVisulasAdminServer build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jude-visulas-fabric-jars
+          path: |
+            JudeClient/build/libs/*.jar
+            JudeVisulasAdminServer/build/libs/*.jar
