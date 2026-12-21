@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "package": "dev.visualclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "EntityMixin",
+    "LivingEntityAccessor",
+    "MinecraftClientAccessor",
+    "ClientPlayerInteractionManagerAccessor",
+    "GameRendererMixin",
+    "InGameOverlayRendererMixin",
+    "HeldItemRendererMixin",
+    "SplashOverlayMixin",
+    "PanoramaMixin",
+    "LogoDrawerMixin",
+    "NoFriendDamageMixin",
+    "TpsMixin",
+    "DanceMixin",
+    "AspectMixin",
+    "NameProtectMixin",
+    "HandledScreenAccessor",
+    "DonateMixin",
+    "DonateTagMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

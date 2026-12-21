@@ -1,0 +1,17 @@
+СБОРКА ЧЕРЕЗ GITHUB ACTIONS
+
+1. Создай пустой репозиторий на https://github.com/new (например, Jude-Visulas).
+2. Распакуй архив и загрузи ВСЁ содержимое в корень репозитория.
+3. Сделай Commit changes в ветку main.
+4. Открой вкладку Actions в репозитории.
+5. Выбери workflow "Build Jude Visulas" и нажми Run workflow.
+   Также сборка автоматически запускается при push изменений в main.
+6. После завершения открой успешный запуск workflow и скачай artifact
+   "jude-visulas-fabric-jars".
+
+В artifact будут JAR клиентского мода и серверного Admin companion.
+Admin companion устанавливается на Fabric-сервер 1.21.11 вместе с Fabric API.
+Для /jvadmin-команд нужен OP (permission level 2).
+
+Примечание: GitHub Actions выполняет сборку, но не публикует файлы в Releases автоматически.
+Если сборка завершится ошибкой, открой Build log и пришли текст ошибки — её нужно исправить.

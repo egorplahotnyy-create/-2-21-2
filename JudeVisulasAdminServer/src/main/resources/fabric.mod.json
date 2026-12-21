@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "judevisulas_admin",
+  "version": "1.0.0",
+  "name": "Jude Visulas Admin",
+  "description": "Server-side admin commands for the owner's Fabric server.",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "dev.judevisulas.admin.JudeVisulasAdmin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
